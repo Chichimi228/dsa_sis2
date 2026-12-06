@@ -1,0 +1,3 @@
+__pycache__/
+data/consumed_data.csv
+data/invalid_records.csv

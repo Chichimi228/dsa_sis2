@@ -1,0 +1,6 @@
+requests
+pandas
+numpy
+kafka-python
+pandera
+matplotlib
